@@ -1,25 +1,9 @@
-# WHISP
+# Whisp Studio
 
-**GAMEPLAY TECHNOLOGIES**
+Whisp Studio is an independent game studio building original multiplayer games on Roblox.
 
-*Build systems. Create worlds.*
+We start with a simple action that feels good on a phone. Then we explore how much players can do with it together, from a quick chase to a shared discovery.
 
----
+We prototype in Roblox Studio with Luau and refine our games through playtests.
 
-## About us
-
-Whisp Studio is an independent gameplay technology project exploring the development of reusable, modular gameplay systems for the Epic Games ecosystem.
-
-## Our focus
-
-- Modular gameplay architecture
-- UEFN and Verse
-- AI-assisted software engineering
-
-## Current development
-
-Exploring our first gameplay systems and building the foundations of an AI-assisted development studio.
-
----
-
-*Early-stage development.*
+*Our first Roblox project is in early development.*
